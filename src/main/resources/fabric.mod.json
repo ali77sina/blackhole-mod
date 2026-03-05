@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "blackholemod",
+  "version": "${version}",
+  "name": "Black Hole & Nuclear Weapons",
+  "description": "Summon devastating black holes that rip blocks from the ground and swirl them in a vortex before exploding! Then use the dropped Nuclear Strike Designator to call in missile strikes with mushroom cloud explosions!",
+  "authors": ["Orca"],
+  "contact": {
+    "homepage": "https://discord.gg/ysVxjmAs"
+  },
+  "license": "MIT",
+  "icon": "assets/blackholemod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.blackhole.mod.BlackHoleMod"],
+    "client": ["com.blackhole.mod.client.BlackHoleModClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
